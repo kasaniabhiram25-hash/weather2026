@@ -1,5 +1,4 @@
-
- // Weather PWA - CIS 503
+// Weather PWA - CIS 503
 // app.js
 
 const DEFAULT_LOCATION = "48706";
@@ -252,4 +251,5 @@ if ("serviceWorker" in navigator) {
 loadWeather();
 loadSchedule();
 
-setInterval(loadWeather, 300000);
+
+
